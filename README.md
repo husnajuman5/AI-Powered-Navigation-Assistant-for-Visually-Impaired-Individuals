@@ -19,14 +19,14 @@ Object detection uses [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5
 ### Object detection
 A phone and the person holding it, detected on the webcam with confidence scores.
 
-![Object detection with bounding boxes](proofs/object-detection.jpg)
+![Object detection with bounding boxes](object-detection.jpg)
 
 ### Live camera feed
 The AI Navigation window showing the camera view in a classroom.
 
-![Live camera feed in a classroom](proofs/live-camera-feed.png)
+![Live camera feed in a classroom](live-camera-feed.png)
 
 ### Terminal output
 Guidance messages printed while the program runs, giving object names and positions.
 
-![Terminal output with guidance messages](proofs/terminal-output.png)
+![Terminal output with guidance messages](terminal-output.png)
