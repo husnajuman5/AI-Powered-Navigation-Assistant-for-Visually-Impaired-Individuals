@@ -13,3 +13,20 @@ Detects objects through a webcam. For people, chairs, cars and bottles, it speak
 
 ## Credit
 Object detection uses [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5) (AGPL-3.0, licence included), with a pretrained model. This project adds the audio guidance.
+
+## Proof of working
+
+### Object detection
+A phone and the person holding it, detected on the webcam with confidence scores.
+
+![Object detection with bounding boxes](proofs/object-detection.jpg)
+
+### Live camera feed
+The AI Navigation window showing the camera view in a classroom.
+
+![Live camera feed in a classroom](proofs/live-camera-feed.png)
+
+### Terminal output
+Guidance messages printed while the program runs, giving object names and positions.
+
+![Terminal output with guidance messages](proofs/terminal-output.png)
