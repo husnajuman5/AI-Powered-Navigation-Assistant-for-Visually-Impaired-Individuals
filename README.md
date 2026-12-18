@@ -45,7 +45,3 @@ Object detection uses [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5
 A phone and the person holding it, detected on the webcam with confidence scores.
 
 ![Object detection with bounding boxes](object-detection.jpg)
-
-A bottle detected on the webcam. The program announces it by voice, for example "bottle ahead, near".
-
-![Bottle detection](bottle-detection.jpg)
